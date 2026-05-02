@@ -1,0 +1,26 @@
+{
+  "deck": "Ophthalmology C2 Reading Trainer",
+  "version": "v1_core_1000",
+  "card_count": 1000,
+  "module_counts": {
+    "01_core_verbs_patterns": 220,
+    "02_phrasal_verbs_in_context": 145,
+    "03_adjectives_nuance": 150,
+    "04_adverbs_modifiers": 100,
+    "05_academic_argumentation": 145,
+    "06_everyday_spoken_english": 95,
+    "07_medical_ophthalmology_reading": 145
+  },
+  "duplicate_front_count": 0,
+  "duplicate_front_examples": {},
+  "missing_required_fields": [],
+  "non_cyrillic_back_ru_count": 0,
+  "non_cyrillic_back_ru_examples": [],
+  "checks": [
+    "exact normalized front deduplication",
+    "required fields present",
+    "module target counts",
+    "Cyrillic native RU back check"
+  ],
+  "status": "PASS"
+}

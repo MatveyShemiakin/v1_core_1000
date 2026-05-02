@@ -1,0 +1,56 @@
+{
+  "deck": "Ophthalmology C2 Reading Trainer",
+  "version": "v1_core_1000",
+  "description": "Curated phrase-based English deck for C1/C2 general, academic, spoken and ophthalmology reading.",
+  "required_fields": [
+    "id",
+    "front_en",
+    "back_ru_native",
+    "example_en",
+    "example_ru",
+    "module",
+    "category",
+    "lesson_week"
+  ],
+  "compatibility_fields_from_previous_seed_deck": [
+    "id",
+    "deck",
+    "category",
+    "subtype",
+    "front_en",
+    "back_ru_native",
+    "usage_note_ru",
+    "example_en",
+    "example_ru",
+    "register",
+    "difficulty",
+    "priority_tags",
+    "tags",
+    "review_mode",
+    "created_at"
+  ],
+  "new_fields": [
+    "version",
+    "module",
+    "sort_order",
+    "lesson_week",
+    "exam_tags",
+    "medical_domain",
+    "ophthalmology_relevance",
+    "training_modes",
+    "quality_flags",
+    "normalized_front",
+    "cloze_en",
+    "cloze_ru_hint",
+    "srs"
+  ],
+  "modules": {
+    "01_core_verbs_patterns": 220,
+    "02_phrasal_verbs_in_context": 145,
+    "03_adjectives_nuance": 150,
+    "04_adverbs_modifiers": 100,
+    "05_academic_argumentation": 145,
+    "06_everyday_spoken_english": 95,
+    "07_medical_ophthalmology_reading": 145
+  }
+}
